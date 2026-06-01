@@ -3,12 +3,17 @@ requires = ["hatchling>=1.27.0"]
 build-backend = "hatchling.build"
 
 [project]
-name = "TEMPLATE_PROJECT_NAME"
+name = "mdn-notebooks"
 version = "0.1.0"
-description = "TEMPLATE_PROJECT_DESCRIPTION"
 readme = "README.md"
 requires-python = ">=3.12,<3.13"
-dependencies = []
+dependencies = [
+    "mdn",
+]
 
+description = "Tutorials for using MDNs"
 [tool.uv]
 package = false
+
+[tool.uv.sources]
+mdn = { git = "https://github.com/STREAM-RS/MDN-STREAM.git", rev = "development" }
